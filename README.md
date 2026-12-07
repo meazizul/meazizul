@@ -1,12 +1,14 @@
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=AI%20Research%20Assistant;Machine%20Learning%20Engineer;NLP%20Researcher;LLM%20Evaluation%20Research;Accessible%20AI%20Systems&center=true&width=500&height=50">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Research%20Engineer;Accessible%2C%20Real-Time%20AI;Best%20Paper%20HM%20%40%20ACM%20DIS%202026;LLMs%20%C2%B7%20NLP%20%C2%B7%20PyTorch&center=true&width=500&height=50">
 </p>
 
 # Hi 👋 I'm Azizul Haque
 
-AI Research Assistant | MS in Applied Artificial Intelligence @ Stevens Institute of Technology | ML, NLP & Accessible AI
+Research Assistant, Interactive Computing Lab @ Stevens Institute of Technology | MS in Applied AI | Accessible, real-time AI
 
-I'm a graduate student in **Applied Artificial Intelligence at Stevens Institute of Technology** (graduating December 2026). My research spans **real-time accessibility systems for blind and low-vision (BLV) people** and **truthfulness evaluation of Large Language Models**.
+🌐 **Portfolio: [azizulhaque.me](https://azizulhaque.me)**
+
+I'm a graduate student in **Applied Artificial Intelligence at Stevens Institute of Technology** (graduating December 2026). My research focuses on **real-time accessibility systems for blind and low-vision (BLV) people**; I have also worked on **truthfulness evaluation of Large Language Models**. I'm looking for full-time Research Engineer and ML Engineer roles.
 
 ---
 
@@ -34,9 +36,9 @@ Research on real-time accessibility systems for blind and low-vision (BLV) audie
 - Conducted **user studies with blind and low-vision participants** to evaluate comprehension and usability
 
 ### AI Research Assistant | ECALab, Stevens Institute of Technology
-*June 2025 to Present*
+*June 2025 to December 2025*
 
-Evaluating and improving the **truthfulness of Large Language Models**.
+Evaluated and improved the **truthfulness of Large Language Models**.
 
 - Designed an LLM truthfulness evaluation pipeline using the **TruthfulQA** benchmark, automating data validation and cutting manual evaluation effort by 40%
 - Implemented **log-likelihood scoring** for multiple-choice evaluation of GPT-2 and GPT-Neo in PyTorch
@@ -57,6 +59,13 @@ Evaluating and improving the **truthfulness of Large Language Models**.
 3. **Accessible Slide Presentation via Intelligent Real-time Editing: Insights from a Wizard-of-Oz Study**<br>
    Azizul Haque, Jonggi Hong<br>
    *ACM SIGACCESS Conference on Computers and Accessibility (ASSETS 2025), Poster* · [DOI](https://doi.org/10.1145/3663547.3759719)
+
+---
+
+## 🏆 Awards
+
+- **Best Paper Honorable Mention**, ACM DIS 2026
+- **NSF I-Corps Regional Program**, Stevens Institute of Technology and New York I-Corps Hub, Fall 2026 (Team ASPIRE)
 
 📖 [Google Scholar](https://scholar.google.com/citations?user=ide-uKkAAAAJ) · [ORCID](https://orcid.org/0009-0004-4081-7442)
 
@@ -105,9 +114,9 @@ Git | Linux | CUDA/GPU
 
 - Real-time accessible slide presentation system for blind and low-vision audiences
 
-**Gap-Sense Crossing Practice** · [Repository](https://github.com/meazizul/Gap-Sense-Crossing-Practice)
+**CrossingTime** (formerly Gap Sense) · [Website](https://azizulhaque.me/crossingtime/) · [App Store](https://apps.apple.com/app/id6819928642) · [Repository](https://github.com/meazizul/crossingtime)
 
-- Street-crossing practice app for blind users
+- Street-crossing timing practice for blind and low-vision students, built with orientation and mobility specialists
 
 ---
 
